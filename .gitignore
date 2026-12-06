@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.log
+.DS_Store
+# rembg model cache is large; it downloads on first AI run
+# (kept out of git, but kept locally so it is not re-downloaded)
+.u2net/
